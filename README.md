@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON FOUR BAR CHAIN MECHANISM
 
-## DATE: 
+## DATE: 05-12-2026
 
 ## AIM:
 
@@ -11,7 +11,7 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/03952954-387e-4fd3-a1a0-a8dd4b82ae07)
 
 ## REQUIREMENTS:
-###  ●	Mech Analyzer software.
+###  ●	Virtual lab software.
 ###  ●	Processor: Minimum 1.5 GHz
 ###  ●	RAM: Minimum 512 MB
 ###  ●	Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
@@ -54,9 +54,17 @@
 
 ## Output:
 
+<img width="880" height="524" alt="Screenshot 2026-12-05 185156" src="https://github.com/user-attachments/assets/183afa2d-b907-48a0-a821-adc0f701bada" />
 
-### Name:
-### Register Number: 
+<img width="935" height="566" alt="Screenshot 2026-12-05 185217" src="https://github.com/user-attachments/assets/b45a2fad-8fbb-409d-ae24-70aaa5b3a0eb" />
+
+<img width="981" height="485" alt="Screenshot 2026-12-05 185231" src="https://github.com/user-attachments/assets/dc0acfbf-0842-4eb4-814c-5bf848e5a540" />
+
+
+
+
+### Name: sagadevan s
+### Register Number: 26018944
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
